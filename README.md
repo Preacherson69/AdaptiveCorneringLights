@@ -8,6 +8,12 @@ This is the plugin. You also need the companion mod from the Steam Workshop.
 
 Click `AdaptiveCorneringLights_Plugin_1.0.zip` in the file list above, then the download button.
 
+## Virus warning?
+
+Some scanners may flag the plugin because it is unsigned and changes headlight angles in the game's memory. In our VirusTotal check on 23 Dec 2026, 1 of 64 scanners flagged it (Cynet, no specific virus name). It has no network functions, and the full source code is included in the zip.
+
+[Check it yourself on VirusTotal](https://www.virustotal.com/gui/file/9bf7c68144464d4a356a2dc4fb0b126c32b0041ef9a0fbaeb585f12d7204365c)
+
 ## Install
 
 1. Close the game.
